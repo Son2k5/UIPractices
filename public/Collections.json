@@ -1,0 +1,32 @@
+[
+    {
+        "title": "People",
+        "count": "144",
+        "mainImage": "https://placehold.co/389x268?text=People",
+        "images": [
+            "https://placehold.co/119x97?text=1",
+            "https://placehold.co/119x97?text=2",
+            "https://placehold.co/119x97?text=3"
+        ]
+    },
+    {
+        "title": "Nature",
+        "count": "7K",
+        "mainImage": "https://placehold.co/389x268?text=Nature",
+        "images": [
+            "https://placehold.co/119x97?text=1",
+            "https://placehold.co/119x97?text=2",
+            "https://placehold.co/119x97?text=3"
+        ]
+    },
+    {
+        "title": "History",
+        "count": "431",
+        "mainImage": "https://placehold.co/389x268?text=History",
+        "images": [
+            "https://placehold.co/119x97?text=1",
+            "https://placehold.co/119x97?text=2",
+            "https://placehold.co/119x97?text=3"
+        ]
+    }
+]
